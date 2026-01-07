@@ -1,0 +1,30 @@
+<html>
+<head>
+    <script>
+        function checkAnswer() {
+            var answer = document.getElementById("answer").value;
+            var result = document.getElementById("quizResult");
+
+            if (answer === "WAD") {
+                result.innerHTML = "Correct!";
+            } else {
+                result.innerHTML = "Incorrect. The correct answer is WAD.";
+            }
+        }
+    </script>
+</head>
+<body>
+
+<h2>Interactive Quiz</h2>
+
+<p>What is the short form of 'Web Application Development'?</p>
+
+<input type="text" id="answer" placeholder="Enter your answer here">
+<button onclick="checkAnswer()">Submit</button>
+
+<p id="quizResult"></p>
+
+<hr>
+
+</body>
+</html>
